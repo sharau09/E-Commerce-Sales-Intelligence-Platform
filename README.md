@@ -1,5 +1,7 @@
 # E-Commerce Sales Intelligence Platform
 
+[![CI](https://github.com/sharau09/E-Commerce-Sales-Intelligence-Platform/actions/workflows/quality.yml/badge.svg)](https://github.com/sharau09/E-Commerce-Sales-Intelligence-Platform/actions/workflows/quality.yml)
+
 An end-to-end analytics prototype built with Flask, SQLite, Pandas and scikit-learn. It explores order, customer and product performance through a web dashboard, reusable SQL analysis and an experimental product-sales forecast.
 
 ## Features
